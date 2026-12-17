@@ -1,101 +1,68 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jan Art Pagaduan</title>
-<meta name="claude:search" content="Dark one-page online portfolio and resume for an IT student: skills, certifications, capstone project, experience and contact email.">
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap">
+<meta name="claude:search" content="Dark one-page IT student portfolio: about, education timeline, radial skill tree, certificates, thesis project, resume downloads and contact details.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600;700&display=swap">
 <style>
-/* Layout: single column; hero with a live-looking link path, then work, credentials, skills, contact */
-:root{color-scheme:dark;--bg:#0a0f1a;--panel:#111a2b;--line:#243250;--fg:#e8eefb;--mute:#93a3c2;--accent:#f2b441;--link:#5fd4c4;
---head:"Space Grotesk",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--body)}
-.wrap{max-width:920px;margin:auto;padding-block:24px 56px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
-nav{display:flex;flex-wrap:wrap;gap:20px;font:13px var(--mono)}
-nav a{color:var(--mute);text-decoration:none}nav a:hover{color:var(--link)}
-a{color:var(--link)}:focus-visible{outline:2px solid var(--link);outline-offset:3px}
-h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;text-wrap:balance}
-header{padding-block:72px 48px}
-h1{font-size:clamp(2.6rem,9vw,5rem);letter-spacing:-.02em}
-h1 span{color:var(--accent)}
-.lead{font-size:1.15rem;max-width:58ch;color:var(--mute)}
-.status{font:13px var(--mono);color:var(--link);margin-bottom:14px}
-.status:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--link);margin-right:8px}
-.path{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:32px;font:13px var(--mono)}
-.path b{font-weight:400;border:1px solid var(--line);background:var(--panel);padding:8px 12px;border-radius:4px}
-.path i{width:32px;height:2px;background:repeating-linear-gradient(90deg,var(--accent) 0 6px,transparent 6px 10px)}
-section{padding-block:44px;border-top:1px solid var(--line)}
-h2{font-size:1.7rem;margin-bottom:22px}
-h3{font-size:1.2rem}
-.meta{color:var(--mute);font:13px var(--mono);margin:6px 0 10px}
-ul{padding-left:18px;margin:8px 0}li::marker{color:var(--accent)}
-.feature{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:24px}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
-.cols>div{min-width:0}
-table{width:100%;border-collapse:collapse}td{padding:12px 0;border-bottom:1px solid var(--line)}td+td{text-align:right;font:13px var(--mono);color:var(--mute);padding-left:16px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.tags span{border:1px solid var(--line);border-radius:4px;padding:3px 10px;font-size:14px}
-.mail{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-code{font:clamp(1rem,4.5vw,1.3rem) var(--mono);color:var(--accent);user-select:all;overflow-wrap:anywhere}
-button{font:600 14px var(--body);background:var(--accent);color:var(--bg);border:0;border-radius:4px;padding:10px 16px;cursor:pointer}
-footer{color:var(--mute);font-size:13px;padding-top:20px}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+:root{color-scheme:dark;--bg:#0a0f1a;--panel:#111a2b;--line:#243250;--fg:#e8eefb;--mute:#93a3c2;--accent:#f2b441;--link:#5fd4c4}
+html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 "Open Sans",system-ui,sans-serif}
+.wrap{max-width:940px;margin:auto;padding:24px 20px 56px}
+nav{display:flex;flex-wrap:wrap;gap:18px;font-size:14px}nav a{color:var(--mute);text-decoration:none}a{color:var(--link)}
+h1,h2,h3{font-family:"Montserrat",system-ui,sans-serif;line-height:1.2;margin:0}
+h1{font-size:clamp(2.6rem,9vw,5rem)}h1 span{color:var(--accent)}h2{font-size:1.8rem;margin-bottom:24px}
+header{padding:64px 0 48px}.status{color:var(--link);font-size:14px}.lead{color:var(--mute);font-size:1.15rem;max-width:58ch}
+section{padding:48px 0;border-top:1px solid var(--line)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{font:600 14px "Open Sans",system-ui,sans-serif;border:1px solid var(--accent);color:var(--accent);background:none;border-radius:4px;padding:10px 18px;text-decoration:none;cursor:pointer}
+.btn.main{background:var(--accent);color:var(--bg)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:22px}
+.tag{display:inline-block;font-size:13px;border:1px solid var(--accent);color:var(--accent);border-radius:99px;padding:2px 12px;margin-bottom:10px}
+li::marker{color:var(--accent)}
+.time{position:relative;display:grid;gap:22px;padding-left:36px}
+.time:before{content:"";position:absolute;left:9px;top:0;bottom:0;width:3px;background:linear-gradient(var(--line),var(--link),var(--accent));transform-origin:top;animation:grow 2s ease-out}
+.stop{position:relative;transition:transform .2s}.stop:hover{transform:translateX(6px)}
+.stop:before{content:"";position:absolute;left:-35px;top:28px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--link)}
+.stop:last-child{border-color:var(--accent);box-shadow:0 0 40px #f2b44133}
+.stop:last-child:before{background:var(--accent);border-color:var(--accent);animation:pulse 2s infinite}
+.yr{font:700 clamp(1.6rem,6vw,2.6rem) "Montserrat",system-ui;color:var(--accent)}
+.stop p{margin:4px 0;color:var(--mute)}
+@keyframes grow{from{transform:scaleY(0)}}@keyframes pulse{50%{box-shadow:0 0 0 9px #f2b44122}}
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.certs img{width:100%;border-radius:6px;display:block;cursor:zoom-in}.certs button{border:0;background:none;padding:0;width:100%}
+.certs p{margin:4px 0;color:var(--mute);font-size:14px}
+svg{width:100%;height:auto;display:block}.br path{fill:none;stroke:var(--c);stroke-width:2;opacity:.6}.br circle{fill:var(--c)}
+.br text{fill:var(--fg);font-size:18px}.br .grp{fill:var(--c);font-weight:600;font-size:19px;paint-order:stroke;stroke:var(--bg);stroke-width:5px}
+.br{transition:opacity .2s;outline:none}svg:has(.br:hover,.br:focus) .br:not(:hover,:focus){opacity:.2}.br:hover path,.br:focus path{opacity:1;stroke-width:3}
+.core{fill:var(--panel);stroke:var(--accent);stroke-width:3}.me{fill:var(--fg);font-weight:700;font-size:22px}
+.lists{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}.lists h3{color:var(--c);font-size:1rem}.lists p{margin:4px 0}
+@media(max-width:600px){svg{display:none}}
+dialog{border:0;padding:0;background:none;max-width:94vw}dialog img{max-width:100%;max-height:88vh;display:block}dialog::backdrop{background:#000c}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
+</head>
+<body>
 <div class="wrap">
-<nav aria-label="Sections"><a href="#work">Work</a><a href="#certs">Certifications</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
-<header>
-<div class="status">Open to a 600-hour OJT placement</div>
-<h1>Jan Art C. <span>Pagaduan</span></h1>
-<p class="lead">4th year BS Information Technology student at the University of the East, Manila. I focus on networking and cybersecurity, and I bring a creative side in 3D modeling and digital design.</p>
-<div class="path" aria-label="Focus areas"><b>Networking</b><i></i><b>Cybersecurity</b><i></i><b>IT support</b></div>
-</header>
-
-<section id="work"><h2>Projects and experience</h2>
-<div class="feature">
-<h3>Web-based sales and inventory system</h3>
-<div class="meta">Capstone project for Bowl of Hyge Pharmacy · PHP, MySQL</div>
-<p>A system for tracking sales and inventory in real time. I handled documentation and database infrastructure.</p>
-<ul><li>Designed and managed the SQL database tables</li><li>Integrated database functions for inventory tracking and transaction records</li><li>Worked with the team on system testing and documentation</li></ul>
-</div>
-<div class="cols" style="margin-top:32px">
-<div><h3>Work immersion</h3><div class="meta">Makati City Hall · 320 hours</div>
-<ul><li>Handled staff nutrition papers</li><li>Managed the data needed for the work</li><li>Assisted senior staff with inventory tracking</li><li>Coordinated with members in different fields</li></ul></div>
-<div><h3>Alumni beauty pageant</h3><div class="meta">Senior high school · Manager and floor director</div>
-<ul><li>Managed all models on the stage floor</li><li>Juggled lighting and the flow of the event</li></ul></div>
-</div></section>
-
-<section id="certs"><h2>Certifications</h2>
-<table>
-<tr><td>IT Specialist: Networking</td><td>2026</td></tr>
-<tr><td>IT Specialist: Artificial Intelligence</td><td>2026</td></tr>
-<tr><td>IT Specialist: Data Analytics</td><td>2026</td></tr>
-<tr><td>Programming Skills Certification</td><td>2026</td></tr>
-<tr><td>IT Specialist: Cybersecurity</td><td>2025</td></tr>
-</table></section>
-
-<section id="skills"><h2>Skills</h2>
-<div class="cols">
-<div><h3>Networks and support</h3><div class="tags"><span>TCP/IP</span><span>Cybersecurity fundamentals</span><span>Technical support</span></div></div>
-<div><h3>Development and data</h3><div class="tags"><span>HTML</span><span>PHP</span><span>SQL</span><span>Technical documentation</span></div></div>
-<div><h3>Design</h3><div class="tags"><span>Adobe Photoshop</span><span>Blender 3D modeling</span></div></div>
-<div><h3>How I work</h3><div class="tags"><span>Problem solving</span><span>Communication</span><span>Time management</span><span>Teamwork</span><span>Adaptability</span><span>Multitasking</span></div></div>
-</div></section>
-
-<section><h2>Education</h2>
-<table>
-<tr><td><b>University of the East, Manila</b><br>BS Information Technology</td><td>2023 to present</td></tr>
-<tr><td><b>Benigno Ninoy S. Aquino High School</b><br>Senior High School, STEM</td><td>2021 to 2023</td></tr>
-<tr><td><b>Benigno Ninoy S. Aquino High School</b><br>Junior High School</td><td>2017 to 2021</td></tr>
-</table></section>
-
-<section id="contact"><h2>Contact</h2>
-<p>Based in Taguig City. If you have an OJT opening in networking, cybersecurity or IT support, email me.</p>
-<div class="mail"><code id="em">janartclaro@gmail.com</code><button type="button" id="cp">Copy email</button></div>
-</section>
-<footer>© 2026 Jan Art C. Pagaduan</footer>
-</div>
+<nav><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#project">Project</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+<header><h1>Jan Art <span>Pagaduan</span></h1>
+<p class="lead">IT student from the Philippines who'd rather build things than just study them.</p>
+<div class="btns"><a class="btn main" href="#project">See my project</a><a class="btn" href="#contact">Contact me</a></div></header>
+<section id="about"><h2>About me</h2><p>I'm Jan Art Pagaduan, an Information Technology student from the Philippines who'd rather build things than just study them.</p><p>I work primarily with Tailwind CSS, JavaScript, PHP and MySQL, and I'm currently expanding my creative toolkit by exploring Adobe Photoshop. I also hold certifications in AI, Cybersecurity, Networking and Data Analytics, which help me approach development with both technical precision and security in mind.</p><p>I'm actively seeking internship opportunities where I can contribute to real-world projects, sharpen my problem-solving skills and keep growing as an IT professional.</p></section>
+<section id="education"><h2>Education</h2><div class="time"><div class="card stop"><div class="yr">2017 – 2021</div><h3>Junior High School</h3><p>Benigno Ninoy S. Aquino High School</p><p>Completed</p></div><div class="card stop"><div class="yr">2021 – 2023</div><h3>Senior High School, STEM</h3><p>Benigno Ninoy S. Aquino High School</p><p>Completed</p></div><div class="card stop"><div class="yr">2023 – 2027</div><h3>BS Information Technology</h3><p>University of the East, Manila</p><p>Expected graduation 2027</p></div></div></section>
+<section id="skills"><h2>Skills</h2><svg viewBox="-510 -510 1020 1020" role="img" aria-label="Radial tree of skills, listed below"><g class="br" tabindex="0" style="--c:#f2b441"><path d="M35.4 -42.1 C73.9 -88.1 73.9 -88.1 112.5 -134.1"/><path d="M112.5 -134.1 C162.3 -193.4 50.0 -247.5 65.4 -323.5"/><circle cx="65.4" cy="-323.5" r="5"/><text transform="translate(68.0 -336.2) rotate(-78.6)" text-anchor="start" dy=".35em">HTML</text><path d="M112.5 -134.1 C162.3 -193.4 109.6 -227.5 143.2 -297.3"/><circle cx="143.2" cy="-297.3" r="5"/><text transform="translate(148.8 -309.0) rotate(-64.3)" text-anchor="start" dy=".35em">CSS</text><path d="M112.5 -134.1 C162.3 -193.4 162.3 -193.4 212.1 -252.8"/><circle cx="212.1" cy="-252.8" r="5"/><text transform="translate(220.5 -262.8) rotate(-50.0)" text-anchor="start" dy=".35em">Tailwind CSS</text><path d="M112.5 -134.1 C162.3 -193.4 205.0 -147.4 267.9 -192.6"/><circle cx="267.9" cy="-192.6" r="5"/><text transform="translate(278.5 -200.2) rotate(-35.7)" text-anchor="start" dy=".35em">JavaScript</text><path d="M112.5 -134.1 C162.3 -193.4 235.0 -92.2 307.2 -120.6"/><circle cx="307.2" cy="-120.6" r="5"/><text transform="translate(319.3 -125.3) rotate(-21.4)" text-anchor="start" dy=".35em">PHP</text><circle cx="112.5" cy="-134.1" r="9"/><text class="grp" x="112.5" y="-150.1" text-anchor="middle">Web</text></g><g class="br" tabindex="0" style="--c:#ff8a7a"><path d="M50.7 21.4 C106.0 44.7 106.0 44.7 161.3 68.0"/><path d="M161.3 68.0 C232.7 98.1 252.4 6.3 329.9 8.2"/><circle cx="329.9" cy="8.2" r="5"/><text transform="translate(342.9 8.6) rotate(1.4)" text-anchor="start" dy=".35em">Python</text><path d="M161.3 68.0 C232.7 98.1 243.1 68.4 317.7 89.4"/><circle cx="317.7" cy="89.4" r="5"/><text transform="translate(330.2 92.9) rotate(15.7)" text-anchor="start" dy=".35em">Java</text><path d="M161.3 68.0 C232.7 98.1 218.7 126.2 285.8 165.0"/><circle cx="285.8" cy="165.0" r="5"/><text transform="translate(297.0 171.5) rotate(30.0)" text-anchor="start" dy=".35em">C#</text><path d="M161.3 68.0 C232.7 98.1 180.8 176.3 236.2 230.4"/><circle cx="236.2" cy="230.4" r="5"/><text transform="translate(245.5 239.5) rotate(44.3)" text-anchor="start" dy=".35em">C++</text><circle cx="161.3" cy="68.0" r="9"/><text class="grp" x="161.3" y="52.0" text-anchor="middle">Programming</text></g><g class="br" tabindex="0" style="--c:#5fd4c4"><path d="M14.9 52.9 C31.1 110.7 31.1 110.7 47.4 168.5"/><path d="M47.4 168.5 C68.4 243.1 98.1 232.7 128.2 304.1"/><circle cx="128.2" cy="304.1" r="5"/><text transform="translate(133.2 316.1) rotate(67.1)" text-anchor="start" dy=".35em">MySQL</text><path d="M47.4 168.5 C68.4 243.1 37.6 249.7 49.2 326.3"/><circle cx="49.2" cy="326.3" r="5"/><text transform="translate(51.1 339.2) rotate(81.4)" text-anchor="start" dy=".35em">Excel</text><circle cx="47.4" cy="168.5" r="9"/><text class="grp" x="47.4" y="152.5" text-anchor="middle">Data</text></g><g class="br" tabindex="0" style="--c:#c79bff"><path d="M-26.3 48.3 C-55.0 101.0 -55.0 101.0 -83.7 153.7"/><path d="M-83.7 153.7 C-120.8 221.8 -62.3 244.7 -81.4 319.8"/><circle cx="-81.4" cy="319.8" r="5"/><text transform="translate(-84.6 332.4) rotate(-75.7)" text-anchor="end" dy=".35em">Figma</text><path d="M-83.7 153.7 C-120.8 221.8 -120.8 221.8 -157.8 289.8"/><circle cx="-157.8" cy="289.8" r="5"/><text transform="translate(-164.0 301.2) rotate(-61.4)" text-anchor="end" dy=".35em">Photoshop</text><path d="M-83.7 153.7 C-120.8 221.8 -171.7 185.1 -224.5 241.9"/><circle cx="-224.5" cy="241.9" r="5"/><text transform="translate(-233.3 251.4) rotate(-47.1)" text-anchor="end" dy=".35em">Blender</text><circle cx="-83.7" cy="153.7" r="9"/><text class="grp" x="-83.7" y="137.7" text-anchor="middle">Design</text></g><g class="br" tabindex="0" style="--c:#6fb1ff"><path d="M-52.6 16.2 C-109.9 33.9 -109.9 33.9 -167.2 51.6"/><path d="M-167.2 51.6 C-241.3 74.4 -230.2 103.8 -300.8 135.7"/><circle cx="-300.8" cy="135.7" r="5"/><text transform="translate(-312.6 141.1) rotate(-24.3)" text-anchor="end" dy=".35em">Networking</text><path d="M-167.2 51.6 C-241.3 74.4 -248.7 43.8 -325.0 57.3"/><circle cx="-325.0" cy="57.3" r="5"/><text transform="translate(-337.8 59.6) rotate(-10.0)" text-anchor="end" dy=".35em">Cybersecurity</text><circle cx="-167.2" cy="51.6" r="9"/><text class="grp" x="-167.2" y="35.6" text-anchor="middle">Security</text></g><g class="br" tabindex="0" style="--c:#9fdc6f"><path d="M-51.7 -18.8 C-108.1 -39.3 -108.1 -39.3 -164.4 -59.9"/><path d="M-164.4 -59.9 C-237.3 -86.4 -246.2 -56.2 -321.7 -73.4"/><circle cx="-321.7" cy="-73.4" r="5"/><text transform="translate(-334.4 -76.3) rotate(12.9)" text-anchor="end" dy=".35em">GitHub</text><path d="M-164.4 -59.9 C-237.3 -86.4 -224.7 -115.2 -293.7 -150.5"/><circle cx="-293.7" cy="-150.5" r="5"/><text transform="translate(-305.2 -156.5) rotate(27.1)" text-anchor="end" dy=".35em">VS Code</text><circle cx="-164.4" cy="-59.9" r="9"/><text class="grp" x="-164.4" y="-75.9" text-anchor="middle">Tools</text></g><g class="br" tabindex="0" style="--c:#93a3c2"><path d="M-23.9 -49.6 C-49.9 -103.6 -49.9 -103.6 -75.9 -157.7" stroke-dasharray="6 5"/><path d="M-75.9 -157.7 C-109.6 -227.5 -162.3 -193.4 -212.1 -252.8" stroke-dasharray="6 5"/><circle cx="-212.1" cy="-252.8" r="5"/><text transform="translate(-220.5 -262.8) rotate(50.0)" text-anchor="end" dy=".35em">Cloud computing</text><path d="M-75.9 -157.7 C-109.6 -227.5 -109.6 -227.5 -143.2 -297.3" stroke-dasharray="6 5"/><circle cx="-143.2" cy="-297.3" r="5"/><text transform="translate(-148.8 -309.0) rotate(64.3)" text-anchor="end" dy=".35em">Database</text><path d="M-75.9 -157.7 C-109.6 -227.5 -50.0 -247.5 -65.4 -323.5" stroke-dasharray="6 5"/><circle cx="-65.4" cy="-323.5" r="5"/><text transform="translate(-68.0 -336.2) rotate(78.6)" text-anchor="end" dy=".35em">Software dev</text><circle cx="-75.9" cy="-157.7" r="9"/><text class="grp" x="-75.9" y="-173.7" text-anchor="middle">Learning</text></g><circle r="55" class="core"/><text class="me" text-anchor="middle" dy=".35em">Jan Art</text></svg><div class="lists"><div style="--c:#f2b441"><h3>Web</h3><p>HTML, CSS, Tailwind CSS, JavaScript, PHP</p></div><div style="--c:#ff8a7a"><h3>Programming</h3><p>Python, Java, C#, C++</p></div><div style="--c:#5fd4c4"><h3>Data</h3><p>MySQL, Excel</p></div><div style="--c:#c79bff"><h3>Design</h3><p>Figma, Photoshop, Blender</p></div><div style="--c:#6fb1ff"><h3>Security</h3><p>Networking, Cybersecurity</p></div><div style="--c:#9fdc6f"><h3>Tools</h3><p>GitHub, VS Code</p></div><div style="--c:#93a3c2"><h3>Learning</h3><p>Cloud computing, Database, Software dev</p></div></div></section>
+<section id="certs"><h2>Certifications</h2><div class="certs"><div class="card"><button type="button" aria-label="Enlarge Data Analytics certificate"><img src="cert-data-analytics.jpg" alt="Data Analytics certificate"></button><h3>Data Analytics</h3><p>IT Specialist · November 25, 2026</p><p>Verification code: <b>hWHc-4wvD</b></p><a href="https://verify.certiport.com" target="_blank" rel="noopener">Verify on Certiport</a></div><div class="card"><button type="button" aria-label="Enlarge Artificial Intelligence certificate"><img src="cert-ai.jpg" alt="Artificial Intelligence certificate"></button><h3>Artificial Intelligence</h3><p>IT Specialist · October 17, 2026</p><p>Verification code: <b>nJLE-uTEm</b></p><a href="https://verify.certiport.com" target="_blank" rel="noopener">Verify on Certiport</a></div><div class="card"><button type="button" aria-label="Enlarge Networking certificate"><img src="cert-networking.jpg" alt="Networking certificate"></button><h3>Networking</h3><p>IT Specialist · April 24, 2026</p><p>Verification code: <b>RcWC-4wUY</b></p><a href="https://verify.certiport.com" target="_blank" rel="noopener">Verify on Certiport</a></div><div class="card"><button type="button" aria-label="Enlarge Cybersecurity certificate"><img src="cert-cybersecurity.jpg" alt="Cybersecurity certificate"></button><h3>Cybersecurity</h3><p>IT Specialist · November 6, 2025</p><p>Verification code: <b>waw5r-FarL</b></p><a href="https://verify.certiport.com" target="_blank" rel="noopener">Verify on Certiport</a></div><div class="card"><h3>Programming Skills Certification</h3><p>2026</p></div></div></section>
+<section id="project"><h2>Thesis project</h2><div class="card"><span class="tag">In progress</span><h3>Web-Based Sales and Inventory System for Bowl of Hygea Pharmacy</h3><p>A management platform being designed to streamline point-of-sale transactions, track real-time stock levels and monitor product expirations for daily pharmacy operations. It is teaching me how critical precision and attention to detail are when building software a business depends on.</p><p><b>My role</b></p><ul><li>Documentation and database infrastructure</li><li>Designing and managing the SQL database tables</li><li>Integrating database functions for inventory tracking and transaction records</li><li>Working with the team on system testing and documentation</li></ul></div>
+<h2 style="margin-top:40px">Experience</h2><h3>Work immersion, Makati City Hall (320 hours)</h3><ul><li>Handled staff nutrition papers</li><li>Managed the data needed for the work</li><li>Assisted senior staff with inventory tracking</li><li>Coordinated with members in different fields</li></ul>
+<h3>Alumni beauty pageant, manager and floor director</h3><ul><li>Managed all models on the stage floor</li><li>Juggled lighting and the flow of the event</li></ul></section>
+<section id="resume"><h2>Resume</h2><div class="btns"><a class="btn main" href="resume.pdf" download>Download resume</a><a class="btn" href="cv.pdf" download>Download CV</a></div></section>
+<section id="contact"><h2>Contact</h2><p>Taguig City, Philippines</p><p>Email: <b>janartclaro@gmail.com</b><br>Phone: <b>0966 750 5618</b></p></section>
+</div><dialog id="zoom"><img alt="Certificate"></dialog>
 <script>
-const b=document.getElementById('cp'),e=document.getElementById('em');
-b.onclick=()=>{const sel=()=>{getSelection().selectAllChildren(e);b.textContent='Selected, now copy it'};
-navigator.clipboard?navigator.clipboard.writeText(e.textContent).then(()=>b.textContent='Copied',sel):sel()};
+const z=document.getElementById('zoom');
+document.querySelectorAll('.certs button').forEach(b=>b.onclick=()=>{z.firstElementChild.src=b.firstElementChild.src;z.showModal()});
+z.onclick=()=>z.close();
 </script>
-
-</body></html>
+</body>
+</html>
